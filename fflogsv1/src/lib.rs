@@ -3,6 +3,7 @@ pub mod extensions;
 pub mod parses;
 pub mod report;
 pub mod tables;
+pub mod universalis;
 use reqwest::{Response, StatusCode};
 use serde::{de::DeserializeOwned, Deserialize};
 use thiserror::Error;
